@@ -1,6 +1,6 @@
 # Foundation 6 extra: C-to-IR examples
 
-Companion to [Foundation 6](Foundation-06-0-C-to-IR.md). Deep dive: [statement lowering](Foundation-06-1-Extra-Clang-IR-DeepDive.md).
+Companion to [Foundation 6](Day-00-0-Foundation-06-0-C-to-IR.md). Deep dive: [statement lowering](Day-00-0-Foundation-06-1-Extra-Clang-IR-DeepDive.md).
 
 Use this command for every example:
 

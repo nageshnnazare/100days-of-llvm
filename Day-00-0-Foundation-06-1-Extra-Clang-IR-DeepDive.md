@@ -1,6 +1,6 @@
 # Foundation 6 extra: The lowering, statement by statement
 
-Companion to [Foundation 6](Foundation-06-0-C-to-IR.md). Examples: [C-to-IR examples](Foundation-06-2-Extra-C-to-IR-Examples.md). Day 92 is the C++ walk through CodeGen. This note is the correspondence you can check by eye.
+Companion to [Foundation 6](Day-00-0-Foundation-06-0-C-to-IR.md). Examples: [C-to-IR examples](Day-00-0-Foundation-06-2-Extra-C-to-IR-Examples.md). Day 92 is the C++ walk through CodeGen. This note is the correspondence you can check by eye.
 
 ## Diagram
 

@@ -4,7 +4,7 @@ Attributes are facts attached to a function, a parameter, a return value, or a c
 
 This note is the dozen attributes that show up in ordinary Clang IR. The full list is [LangRef's attribute section](https://llvm.org/docs/LangRef.html#function-attributes). Day 48 (Attributor) is how LLVM infers more of them. Day 101 is `noundef` as a poison rule.
 
-Deep dive: [where attributes sit in the API](Foundation-08-1-Extra-Attributes-DeepDive.md). Examples: [attribute examples](Foundation-08-2-Extra-Attributes-Examples.md).
+Deep dive: [where attributes sit in the API](Day-00-0-Foundation-08-1-Extra-Attributes-DeepDive.md). Examples: [attribute examples](Day-00-0-Foundation-08-2-Extra-Attributes-Examples.md).
 
 ## Diagram
 

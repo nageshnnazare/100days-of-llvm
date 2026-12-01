@@ -1,6 +1,6 @@
 # Foundation 3 extra: Type examples
 
-Companion to [Foundation 3](Foundation-03-0-Types.md). Deep dive: [type representation](Foundation-03-1-Extra-Types-DeepDive.md).
+Companion to [Foundation 3](Day-00-0-Foundation-03-0-Types.md). Deep dive: [type representation](Day-00-0-Foundation-03-1-Extra-Types-DeepDive.md).
 
 ## Diagram
 

@@ -1,6 +1,6 @@
 # Foundation 5 extra: SSA examples
 
-Companion to [Foundation 5](Foundation-05-0-SSA.md). Deep dive: [defs and uses](Foundation-05-1-Extra-SSA-DeepDive.md).
+Companion to [Foundation 5](Day-00-0-Foundation-05-0-SSA.md). Deep dive: [defs and uses](Day-00-0-Foundation-05-1-Extra-SSA-DeepDive.md).
 
 ## Diagram
 

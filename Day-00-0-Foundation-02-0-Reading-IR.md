@@ -2,7 +2,7 @@
 
 LLVM IR's text format is a programming language with a small grammar. Every later day quotes it. This note is the grammar you need in order to read those quotes.
 
-Deep dive: [syntax rules](Foundation-02-1-Extra-IR-Syntax-DeepDive.md). Examples: [syntax examples](Foundation-02-2-Extra-IR-Syntax-Examples.md). The specification is [LangRef's identifier and instruction sections](https://llvm.org/docs/LangRef.html#identifiers).
+Deep dive: [syntax rules](Day-00-0-Foundation-02-1-Extra-IR-Syntax-DeepDive.md). Examples: [syntax examples](Day-00-0-Foundation-02-2-Extra-IR-Syntax-Examples.md). The specification is [LangRef's identifier and instruction sections](https://llvm.org/docs/LangRef.html#identifiers).
 
 ## Diagram
 

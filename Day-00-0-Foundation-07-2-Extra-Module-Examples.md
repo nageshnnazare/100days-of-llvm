@@ -1,6 +1,6 @@
 # Foundation 7 extra: Module examples
 
-Companion to [Foundation 7](Foundation-07-0-Modules-and-Globals.md). Deep dive: [the Module class](Foundation-07-1-Extra-Module-DeepDive.md).
+Companion to [Foundation 7](Day-00-0-Foundation-07-0-Modules-and-Globals.md). Deep dive: [the Module class](Day-00-0-Foundation-07-1-Extra-Module-DeepDive.md).
 
 ## Diagram
 

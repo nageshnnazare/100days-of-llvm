@@ -51,29 +51,29 @@ Source links inside the lessons point at [llvm/llvm-project](https://github.com/
 
 Read these before Day 0. They are the text format, the types, and the instructions. Later days assume them.
 
-**Foundation 1 — [What LLVM is](Foundation-01-0-The-Compiler-Pipeline.md).** Clang, `opt`, and `llc`, and which directory in the monorepo holds each one.
-Deep dives and examples: [monorepo map](Foundation-01-1-Extra-Monorepo-DeepDive.md), [pipeline examples](Foundation-01-2-Extra-Pipeline-Examples.md).
+**Foundation 1 — [What LLVM is](Day-00-0-Foundation-01-0-The-Compiler-Pipeline.md).** Clang, `opt`, and `llc`, and which directory in the monorepo holds each one.
+Deep dives and examples: [monorepo map](Day-00-0-Foundation-01-1-Extra-Monorepo-DeepDive.md), [pipeline examples](Day-00-0-Foundation-01-2-Extra-Pipeline-Examples.md).
 
-**Foundation 2 — [How to read a `.ll` file](Foundation-02-0-Reading-IR.md).** `@` and `%`, types next to values, labels, terminators, and why an unnamed number is sometimes skipped.
-Deep dives and examples: [syntax rules](Foundation-02-1-Extra-IR-Syntax-DeepDive.md), [syntax examples](Foundation-02-2-Extra-IR-Syntax-Examples.md).
+**Foundation 2 — [How to read a `.ll` file](Day-00-0-Foundation-02-0-Reading-IR.md).** `@` and `%`, types next to values, labels, terminators, and why an unnamed number is sometimes skipped.
+Deep dives and examples: [syntax rules](Day-00-0-Foundation-02-1-Extra-IR-Syntax-DeepDive.md), [syntax examples](Day-00-0-Foundation-02-2-Extra-IR-Syntax-Examples.md).
 
-**Foundation 3 — [Types](Foundation-03-0-Types.md).** `i32`, `i1`, `ptr`, structs, arrays, and vectors, and why signedness is an opcode.
-Deep dives and examples: [type representation](Foundation-03-1-Extra-Types-DeepDive.md), [type examples](Foundation-03-2-Extra-Types-Examples.md).
+**Foundation 3 — [Types](Day-00-0-Foundation-03-0-Types.md).** `i32`, `i1`, `ptr`, structs, arrays, and vectors, and why signedness is an opcode.
+Deep dives and examples: [type representation](Day-00-0-Foundation-03-1-Extra-Types-DeepDive.md), [type examples](Day-00-0-Foundation-03-2-Extra-Types-Examples.md).
 
-**Foundation 4 — [The core instructions](Foundation-04-0-Instructions.md).** Terminators, arithmetic, memory, `phi`, and `getelementptr`, as four groups.
-Deep dives and examples: [opcode list](Foundation-04-1-Extra-Instructions-DeepDive.md), [instruction examples](Foundation-04-2-Extra-Instructions-Examples.md).
+**Foundation 4 — [The core instructions](Day-00-0-Foundation-04-0-Instructions.md).** Terminators, arithmetic, memory, `phi`, and `getelementptr`, as four groups.
+Deep dives and examples: [opcode list](Day-00-0-Foundation-04-1-Extra-Instructions-DeepDive.md), [instruction examples](Day-00-0-Foundation-04-2-Extra-Instructions-Examples.md).
 
-**Foundation 5 — [SSA for readers](Foundation-05-0-SSA.md).** One definition per name, and how to read a `phi`, including a loop.
-Deep dives and examples: [defs and uses](Foundation-05-1-Extra-SSA-DeepDive.md), [SSA examples](Foundation-05-2-Extra-SSA-Examples.md).
+**Foundation 5 — [SSA for readers](Day-00-0-Foundation-05-0-SSA.md).** One definition per name, and how to read a `phi`, including a loop.
+Deep dives and examples: [defs and uses](Day-00-0-Foundation-05-1-Extra-SSA-DeepDive.md), [SSA examples](Day-00-0-Foundation-05-2-Extra-SSA-Examples.md).
 
-**Foundation 6 — [C, as Clang first emits it](Foundation-06-0-C-to-IR.md).** Allocas, stores, and branches, before mem2reg deletes them.
-Deep dives and examples: [statement lowering](Foundation-06-1-Extra-Clang-IR-DeepDive.md), [C-to-IR examples](Foundation-06-2-Extra-C-to-IR-Examples.md).
+**Foundation 6 — [C, as Clang first emits it](Day-00-0-Foundation-06-0-C-to-IR.md).** Allocas, stores, and branches, before mem2reg deletes them.
+Deep dives and examples: [statement lowering](Day-00-0-Foundation-06-1-Extra-Clang-IR-DeepDive.md), [C-to-IR examples](Day-00-0-Foundation-06-2-Extra-C-to-IR-Examples.md).
 
-**Foundation 7 — [Modules and globals](Foundation-07-0-Modules-and-Globals.md).** The triple, `define` versus `declare`, and what `@name` points at.
-Deep dives and examples: [Module class](Foundation-07-1-Extra-Module-DeepDive.md), [module examples](Foundation-07-2-Extra-Module-Examples.md).
+**Foundation 7 — [Modules and globals](Day-00-0-Foundation-07-0-Modules-and-Globals.md).** The triple, `define` versus `declare`, and what `@name` points at.
+Deep dives and examples: [Module class](Day-00-0-Foundation-07-1-Extra-Module-DeepDive.md), [module examples](Day-00-0-Foundation-07-2-Extra-Module-Examples.md).
 
-**Foundation 8 — [Attributes](Foundation-08-0-Attributes.md).** `noundef`, `readonly`, `optnone`, and the `#0` group at the bottom of a file.
-Deep dives and examples: [attribute classes](Foundation-08-1-Extra-Attributes-DeepDive.md), [attribute examples](Foundation-08-2-Extra-Attributes-Examples.md).
+**Foundation 8 — [Attributes](Day-00-0-Foundation-08-0-Attributes.md).** `noundef`, `readonly`, `optnone`, and the `#0` group at the bottom of a file.
+Deep dives and examples: [attribute classes](Day-00-0-Foundation-08-1-Extra-Attributes-DeepDive.md), [attribute examples](Day-00-0-Foundation-08-2-Extra-Attributes-Examples.md).
 
 ### Phase 1 — Core IR and early optimizations
 

@@ -1,6 +1,6 @@
 # Foundation 5 extra: Definitions, uses, and the dominance rule
 
-Companion to [Foundation 5](Foundation-05-0-SSA.md). Examples: [SSA examples](Foundation-05-2-Extra-SSA-Examples.md).
+Companion to [Foundation 5](Day-00-0-Foundation-05-0-SSA.md). Examples: [SSA examples](Day-00-0-Foundation-05-2-Extra-SSA-Examples.md).
 
 ## Diagram
 

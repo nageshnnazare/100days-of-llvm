@@ -1,6 +1,6 @@
 # Setup and Toolchain
 
-Every later day assumes you can dump LLVM IR, run one pass, and read the result. Do this once before [Foundation 6](Foundation-06-0-C-to-IR.md). Foundations 1–5 explain what the dumped file means.
+Every later day assumes you can dump LLVM IR, run one pass, and read the result. Do this once before [Foundation 6](Day-00-0-Foundation-06-0-C-to-IR.md). Foundations 1–5 explain what the dumped file means.
 
 The study notes point at the upstream tree [llvm/llvm-project](https://github.com/llvm/llvm-project). You do not need a full from-source build to start. A packaged `clang`, `opt`, and `llc` is enough until Day 93 (out-of-tree passes) and Day 94 (TableGen).
 

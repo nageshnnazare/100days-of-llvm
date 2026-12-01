@@ -4,7 +4,7 @@ A `.ll` file is one module. The module has a header (the triple and the data lay
 
 Day 49 is linkage as an optimization (internalize, and what it unlocks). Day 102 is how to decode a data-layout string. Here you only need to know what each line is for.
 
-Deep dive: [the Module class](Foundation-07-1-Extra-Module-DeepDive.md). Examples: [module examples](Foundation-07-2-Extra-Module-Examples.md).
+Deep dive: [the Module class](Day-00-0-Foundation-07-1-Extra-Module-DeepDive.md). Examples: [module examples](Day-00-0-Foundation-07-2-Extra-Module-Examples.md).
 
 ## Diagram
 

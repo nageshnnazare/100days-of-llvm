@@ -1,6 +1,6 @@
 # Foundation 4 extra: Instruction examples
 
-Companion to [Foundation 4](Foundation-04-0-Instructions.md). Deep dive: [opcode list](Foundation-04-1-Extra-Instructions-DeepDive.md).
+Companion to [Foundation 4](Day-00-0-Foundation-04-0-Instructions.md). Deep dive: [opcode list](Day-00-0-Foundation-04-1-Extra-Instructions-DeepDive.md).
 
 ## Diagram
 

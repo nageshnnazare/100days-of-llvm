@@ -2,7 +2,7 @@
 
 Optimized IR is a bad place to learn the mapping from C, because the mapping has already been optimized away. This note is the unoptimized shape: allocas, stores, loads, and branches. Day 5 and Day 6 exist to delete that shape. Day 92 is how Clang's CodeGen walks the AST. Here you only learn to recognize the result.
 
-Deep dive: [what Clang is doing, one statement at a time](Foundation-06-1-Extra-Clang-IR-DeepDive.md). Examples: [C-to-IR examples](Foundation-06-2-Extra-C-to-IR-Examples.md).
+Deep dive: [what Clang is doing, one statement at a time](Day-00-0-Foundation-06-1-Extra-Clang-IR-DeepDive.md). Examples: [C-to-IR examples](Day-00-0-Foundation-06-2-Extra-C-to-IR-Examples.md).
 
 ## Diagram
 

@@ -1,6 +1,6 @@
 # Foundation 8 extra: Attribute examples
 
-Companion to [Foundation 8](Foundation-08-0-Attributes.md). Deep dive: [attribute classes](Foundation-08-1-Extra-Attributes-DeepDive.md).
+Companion to [Foundation 8](Day-00-0-Foundation-08-0-Attributes.md). Deep dive: [attribute classes](Day-00-0-Foundation-08-1-Extra-Attributes-DeepDive.md).
 
 ## Diagram
 

@@ -1,6 +1,6 @@
 # Foundation 2 extra: Syntax the printer and the parser agree on
 
-Companion to [Foundation 2](Foundation-02-0-Reading-IR.md). Examples: [syntax examples](Foundation-02-2-Extra-IR-Syntax-Examples.md).
+Companion to [Foundation 2](Day-00-0-Foundation-02-0-Reading-IR.md). Examples: [syntax examples](Day-00-0-Foundation-02-2-Extra-IR-Syntax-Examples.md).
 
 ## Diagram
 

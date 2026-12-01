@@ -1,6 +1,6 @@
 # Foundation 1 extra: Pipeline examples
 
-Companion to [Foundation 1](Foundation-01-0-The-Compiler-Pipeline.md). Deep dive: [monorepo map](Foundation-01-1-Extra-Monorepo-DeepDive.md).
+Companion to [Foundation 1](Day-00-0-Foundation-01-0-The-Compiler-Pipeline.md). Deep dive: [monorepo map](Day-00-0-Foundation-01-1-Extra-Monorepo-DeepDive.md).
 
 ## Diagram
 

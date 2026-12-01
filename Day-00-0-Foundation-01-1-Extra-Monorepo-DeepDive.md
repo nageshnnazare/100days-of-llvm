@@ -1,6 +1,6 @@
 # Foundation 1 extra: The monorepo, one directory at a time
 
-Companion to [Foundation 1](Foundation-01-0-The-Compiler-Pipeline.md). Examples: [pipeline examples](Foundation-01-2-Extra-Pipeline-Examples.md).
+Companion to [Foundation 1](Day-00-0-Foundation-01-0-The-Compiler-Pipeline.md). Examples: [pipeline examples](Day-00-0-Foundation-01-2-Extra-Pipeline-Examples.md).
 
 ## Diagram
 

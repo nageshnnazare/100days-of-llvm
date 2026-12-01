@@ -4,7 +4,7 @@ Read this before Day 0. Day 0 explains how passes are scheduled. This note expla
 
 LLVM is a set of libraries and tools for compiling and analyzing programs. It is not a programming language. Clang is a C, C++, and Objective-C frontend that produces LLVM IR. `opt` transforms that IR. `llc` turns IR into assembly or an object file. A linker (`ld.lld`, or the system linker) produces the executable.
 
-Deep dive: [monorepo map](Foundation-01-1-Extra-Monorepo-DeepDive.md). Examples: [pipeline examples](Foundation-01-2-Extra-Pipeline-Examples.md).
+Deep dive: [monorepo map](Day-00-0-Foundation-01-1-Extra-Monorepo-DeepDive.md). Examples: [pipeline examples](Day-00-0-Foundation-01-2-Extra-Pipeline-Examples.md).
 
 ## Diagram
 

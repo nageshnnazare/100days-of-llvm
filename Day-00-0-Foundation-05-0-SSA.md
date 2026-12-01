@@ -4,7 +4,7 @@ Static single assignment means each value is defined once. The name `%s` is that
 
 Day 5 is the algorithm that inserts those phis. Day 4 is why they sit in particular blocks. This note is only how to read them.
 
-Deep dive: [defs, uses, and the verifier](Foundation-05-1-Extra-SSA-DeepDive.md). Examples: [SSA examples](Foundation-05-2-Extra-SSA-Examples.md).
+Deep dive: [defs, uses, and the verifier](Day-00-0-Foundation-05-1-Extra-SSA-DeepDive.md). Examples: [SSA examples](Day-00-0-Foundation-05-2-Extra-SSA-Examples.md).
 
 ## Diagram
 

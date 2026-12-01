@@ -2,7 +2,7 @@
 
 LangRef lists dozens of instructions. A typical function from Clang uses about fifteen of them. This is that set, grouped the way you should recognize them. Predicates, flags, and the long tail (`callbr`, `indirectbr`, `va_arg`) can wait.
 
-Deep dive: [the opcode list in the source](Foundation-04-1-Extra-Instructions-DeepDive.md). Examples: [instruction examples](Foundation-04-2-Extra-Instructions-Examples.md).
+Deep dive: [the opcode list in the source](Day-00-0-Foundation-04-1-Extra-Instructions-DeepDive.md). Examples: [instruction examples](Day-00-0-Foundation-04-2-Extra-Instructions-Examples.md).
 
 ## Diagram
 

@@ -2,7 +2,7 @@
 
 Every operand in LLVM IR has a type, written in the instruction. There is no separate symbol table to consult. This note is the set of types you will see in almost every file. Layout in memory (padding, endianness) is Day 102. Poison, which is a property of a value and not a type, is Day 101.
 
-Deep dive: [how types are represented](Foundation-03-1-Extra-Types-DeepDive.md). Examples: [type examples](Foundation-03-2-Extra-Types-Examples.md). Specification: [LangRef types](https://llvm.org/docs/LangRef.html#type-system).
+Deep dive: [how types are represented](Day-00-0-Foundation-03-1-Extra-Types-DeepDive.md). Examples: [type examples](Day-00-0-Foundation-03-2-Extra-Types-Examples.md). Specification: [LangRef types](https://llvm.org/docs/LangRef.html#type-system).
 
 ## Diagram
 

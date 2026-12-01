@@ -1,6 +1,6 @@
 # Foundation 2 extra: Syntax examples
 
-Companion to [Foundation 2](Foundation-02-0-Reading-IR.md). Deep dive: [syntax rules](Foundation-02-1-Extra-IR-Syntax-DeepDive.md).
+Companion to [Foundation 2](Day-00-0-Foundation-02-0-Reading-IR.md). Deep dive: [syntax rules](Day-00-0-Foundation-02-1-Extra-IR-Syntax-DeepDive.md).
 
 ## Diagram
 

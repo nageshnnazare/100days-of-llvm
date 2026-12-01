@@ -1,6 +1,6 @@
 # Foundation 8 extra: Attribute classes
 
-Companion to [Foundation 8](Foundation-08-0-Attributes.md). Examples: [attribute examples](Foundation-08-2-Extra-Attributes-Examples.md).
+Companion to [Foundation 8](Day-00-0-Foundation-08-0-Attributes.md). Examples: [attribute examples](Day-00-0-Foundation-08-2-Extra-Attributes-Examples.md).
 
 ## Diagram
 

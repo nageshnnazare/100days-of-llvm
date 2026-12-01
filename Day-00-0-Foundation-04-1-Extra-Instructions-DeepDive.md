@@ -1,6 +1,6 @@
 # Foundation 4 extra: The opcode list is a `.def` file
 
-Companion to [Foundation 4](Foundation-04-0-Instructions.md). Examples: [instruction examples](Foundation-04-2-Extra-Instructions-Examples.md).
+Companion to [Foundation 4](Day-00-0-Foundation-04-0-Instructions.md). Examples: [instruction examples](Day-00-0-Foundation-04-2-Extra-Instructions-Examples.md).
 
 ## Diagram
 

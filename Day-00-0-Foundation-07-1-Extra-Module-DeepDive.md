@@ -1,6 +1,6 @@
 # Foundation 7 extra: The Module object
 
-Companion to [Foundation 7](Foundation-07-0-Modules-and-Globals.md). Examples: [module examples](Foundation-07-2-Extra-Module-Examples.md).
+Companion to [Foundation 7](Day-00-0-Foundation-07-0-Modules-and-Globals.md). Examples: [module examples](Day-00-0-Foundation-07-2-Extra-Module-Examples.md).
 
 ## Diagram
 

@@ -1,6 +1,6 @@
 # Foundation 3 extra: Where types live in the C++ API
 
-Companion to [Foundation 3](Foundation-03-0-Types.md). Examples: [type examples](Foundation-03-2-Extra-Types-Examples.md).
+Companion to [Foundation 3](Day-00-0-Foundation-03-0-Types.md). Examples: [type examples](Day-00-0-Foundation-03-2-Extra-Types-Examples.md).
 
 ## Diagram
 
