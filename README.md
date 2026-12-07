@@ -2,7 +2,7 @@
 
 A reading plan for the [LLVM project](https://github.com/llvm/llvm-project): IR, the optimization pipeline, code generation, LTO, Clang's lowering into IR, and MLIR. Foundations 1–8 teach how to read a `.ll` file. Days 0–100 are the original plan. Days 101–120 cover the semantics and passes that plan only mentioned in passing: poison, atomics, exceptions, coroutines, and the memory opts that sit next to the vectorizer. Each lesson has a diagram of the shape being taught. Each day names the source file to open and a command to run.
 
-Read the foundations before Day 0. Do [Setup and toolchain](Setup-and-Toolchain.md) once, before Foundation 6. The short cheat-sheet of common passes is the [glossary](Glossary-of-LLVM-Passes.md). Day 100 maps questions ("why did this loop disappear?") back to the day that answers them.
+Read the foundations before Day 0. Do [Setup and toolchain](Setup-and-Toolchain.md) once, before Foundation 6. The short cheat-sheet of common passes is the [pass glossary](Glossary-of-LLVM-Passes.md), and the C++ class/function reference across frontend, IR, and backend is the [API & types glossary](Glossary-of-LLVM-APIs-and-Types.md). Day 100 maps questions ("why did this loop disappear?") back to the day that answers them.
 
 ## How a day is organized
 
@@ -74,6 +74,22 @@ Deep dives and examples: [Module class](Day-00-0-Foundation-07-1-Extra-Module-De
 
 **Foundation 8 — [Attributes](Day-00-0-Foundation-08-0-Attributes.md).** `noundef`, `readonly`, `optnone`, and the `#0` group at the bottom of a file.
 Deep dives and examples: [attribute classes](Day-00-0-Foundation-08-1-Extra-Attributes-DeepDive.md), [attribute examples](Day-00-0-Foundation-08-2-Extra-Attributes-Examples.md).
+
+### Phase 0.5 — Bridge: From C & Text IR to Passes
+
+Read these between Foundations and Day 0–1. They explain how C becomes in-memory IR and what shape the IR is in when passes receive it.
+
+**Bridge 1 — [From C source to the Pass Manager](Day-00-0-Foundation-Bridge-01-0-From-C-to-PassManager.md).** Clang AST, CodeGen, `IRBuilder`, and how an in-memory `Module` enters `PassBuilder`.
+Deep dives and examples: [CodeGen to PassBuilder](Day-00-0-Foundation-Bridge-01-1-Extra-From-C-to-PassManager-DeepDive.md), [C-to-PassManager examples](Day-00-0-Foundation-Bridge-01-2-Extra-From-C-to-PassManager-Examples.md).
+
+**Bridge 2 — [The in-memory IR that passes actually receive](Day-00-0-Foundation-Bridge-02-0-In-Memory-IR-for-Passes.md).** `Module` -> `Function` -> `BasicBlock` -> `Instruction`, `Value`/`User`/`Constant`, `dyn_cast`, and `DataLayout`.
+Deep dives and examples: [Value/User/Use internals](Day-00-0-Foundation-Bridge-02-1-Extra-In-Memory-IR-DeepDive.md), [in-memory IR examples](Day-00-0-Foundation-Bridge-02-2-Extra-In-Memory-IR-Examples.md).
+
+**Bridge 3 — [What shape the IR is in when it reaches optimizations](Day-00-0-Foundation-Bridge-03-0-IR-State-Before-Optimizations.md).** Raw CodeGen IR -> promoted SSA (`SROA`/`Mem2Reg`) -> CGSCC/Inlined -> canonical loops (`LoopSimplify`/`LCSSA`) -> backend lowering.
+Deep dives and examples: [pipeline stages](Day-00-0-Foundation-Bridge-03-1-Extra-IR-State-DeepDive.md), [IR state examples](Day-00-0-Foundation-Bridge-03-2-Extra-IR-State-Examples.md).
+
+**Bridge 4 — [Common anatomy of an LLVM optimization pass](Day-00-0-Foundation-Bridge-04-0-Anatomy-of-an-Optimization-Pass.md).** `AnalysisManager` queries, canonicalization vs simplification, worklists, `IRBuilder`/`RAUW`, legality flags (`nsw`, `noundef`), and `PreservedAnalyses`.
+Deep dives and examples: [pass execution & legality](Day-00-0-Foundation-Bridge-04-1-Extra-Pass-Anatomy-DeepDive.md), [pass anatomy examples](Day-00-0-Foundation-Bridge-04-2-Extra-Pass-Anatomy-Examples.md).
 
 ### Phase 1 — Core IR and early optimizations
 
